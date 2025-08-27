@@ -1,0 +1,4 @@
+API_ID=l9q2j7ebfk
+API_ENDPOINT=https://l9q2j7ebfk.execute-api.us-east-2.amazonaws.com/dev/files
+WEBSITE_URL=http://file-portal-bucket-thorito.s3-website-us-east-2.amazonaws.com
+WEBSITE_URL=http://file-portal-bucket-thorito.s3-website-us-east-2.amazonaws.com

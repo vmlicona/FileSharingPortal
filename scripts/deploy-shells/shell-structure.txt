@@ -1,0 +1,15 @@
+file-portal-deploy/
+│
+├── config.sh
+├── 1-setup-prerequisites.sh
+├── 2-create-storage.sh
+├── 3-create-iam-role.sh
+├── 4-deploy-lambda.sh
+├── 5-create-api-gateway.sh
+├── 6-deploy-frontend.sh
+├── 7-cleanup-resources.sh
+├── deploy-all.sh
+└── templates/
+    ├── bucket-policy.json
+    ├── trust-policy.json
+    └── index.html
